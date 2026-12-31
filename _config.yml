@@ -10,7 +10,7 @@ locale                   : "China Hubei"
 title                    : "Song Mengjie / Personal Homepage"
 title_separator          : "-"
 name                     : &name "Song Mengjie"
-description              : &description "A fourth year undergraduate student from China University of Geosciences Wuhan"
+description              : &description "PhD candidate in Civil Engineering at the Institute of Rock and Soil Mechanics, Chinese Academy of Sciences. Research on slope disaster monitoring and prevention."
 url                      : https://songmengjie2002.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "songmengjie2002/songmengjie2002.github.io"
@@ -82,10 +82,10 @@ analytics:
 author:
   name             : "Song Mengjie"
   avatar           : "profile.png"
-  bio              : "China University of Geosciences Wuhan"
+  bio              : "PhD candidate, Institute of Rock and Soil Mechanics, CAS"
   location         : "China Hubei"
   employer         :
-  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
+  pubmed           :
   email            :
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
@@ -102,13 +102,13 @@ author:
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
   linkedin         :
-  orcid            : "http://orcid.org/yourorcidurl"
+  orcid            :
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
   steam            :
   tumblr           :
-  twitter          : "replacethistwitterhandle"
+  twitter          :
   vine             :
   weibo            :
   xing             :

@@ -11,49 +11,37 @@ redirect_from:
 
 Education
 ======
-* B.S. in GitHub, GitHub University, 2012
-* M.S. in Jekyll, GitHub University, 2014
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
+* Ph.D. candidate in Civil Engineering, Institute of Rock and Soil Mechanics, Chinese Academy of Sciences, 2024 – present
+* B.Eng. in Exploration Technology and Engineering (drilling engineering direction), China University of Geosciences (Wuhan), 2020 – 2024
 
-Work experience
+Research interests
 ======
-* Summer 2015: Research Assistant
-  * Github University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
+* Slope disaster monitoring and prevention
+* Relationship between electrical resistivity and rock strength
+* Clustering-based zoning for slope stability assessment
+* Geotechnical numerical modeling and scientific visualization
 
-* Fall 2015: Research Assistant
-  * Github University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
-  
 Skills
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* Numerical modeling: Phase2 (RS2), FLAC3D, GeoStudio, Abaqus
+* Programming and analysis: Python, MATLAB
+* Visualization and plotting: Matplotlib, Origin, ParaView
+* Academic writing and engineering analysis
 
 Publications
 ======
   <ul>{% for post in site.publications %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
-  
+
 Talks
 ======
   <ul>{% for post in site.talks %}
     {% include archive-single-talk-cv.html %}
   {% endfor %}</ul>
-  
+
 Teaching
 ======
   <ul>{% for post in site.teaching %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
